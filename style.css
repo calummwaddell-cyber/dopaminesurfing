@@ -1,0 +1,18 @@
+@font-face{font-family:B;src:url(BricolageGrotesque-ExtraBold.ttf)}
+@font-face{font-family:I;src:url(InstrumentSans-SemiBold.ttf)}
+:root{--ink:#10253F;--cream:#FFF3E0;--sun:#FF7A45;--pink:#FF5D8F;--sea:#2E7FA0;--deep:#1F5D7A;--sky:#FFC38B}
+*{box-sizing:border-box}
+body{margin:0;font-family:I,-apple-system,sans-serif;color:var(--ink);background:var(--sky);line-height:1.55;font-size:17px}
+main{max-width:760px;margin:0 auto;padding:40px 22px 0}
+header{display:flex;align-items:center;gap:18px;margin-bottom:26px}
+header img{width:84px;height:84px;border-radius:20px;border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink)}
+h1{font-family:B;font-size:44px;line-height:1;margin:0;letter-spacing:-1px}
+h2{font-family:B;font-size:24px;margin:26px 0 6px}
+.card{background:var(--cream);border:3px solid var(--ink);border-radius:22px;box-shadow:6px 6px 0 var(--ink);padding:22px 24px;margin-bottom:24px}
+.lead{font-size:20px}
+.shots{display:flex;gap:18px;justify-content:center;margin:10px 0 28px;flex-wrap:wrap}
+.shots img{width:min(46%,300px);border-radius:24px;border:3px solid var(--ink);box-shadow:6px 6px 0 var(--ink)}
+a{color:var(--deep);font-weight:600}
+.btn{display:inline-block;background:var(--pink);color:var(--ink);text-decoration:none;font-family:B;font-size:20px;padding:12px 22px;border:3px solid var(--ink);border-radius:16px;box-shadow:4px 4px 0 var(--ink)}
+footer{background:var(--deep);color:var(--cream);text-align:center;padding:40px 20px 30px;margin-top:40px;border-top:3px solid var(--ink);font-size:14px}
+footer a{color:var(--cream)}
